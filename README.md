@@ -16,7 +16,7 @@ The robot operates in a discrete grid where each cell can be free, an obstacle, 
 ## Project structure
 
 ```
-05_amazon_warehouse_astar/
+amazon-warehouse-astar/
 ├── warehouse_astar.py   # Complete implementation: Node class, A*, action plan, map parser
 └── requirements.txt
 ```
